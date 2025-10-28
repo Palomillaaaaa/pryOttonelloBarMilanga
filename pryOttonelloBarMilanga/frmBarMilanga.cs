@@ -35,9 +35,11 @@ namespace pryOttonelloBarMilanga
             dvgDatos.Rows.Add("Gonzalo", 0, 0, 0, 0);
             dvgDatos.Rows.Add("Alberto", 0, 0, 0, 0);
         }
-    
+
         //Validar los datos de la Grilla
-    
+
+        i = 0;
+        while (int <)
     }
 
 }
