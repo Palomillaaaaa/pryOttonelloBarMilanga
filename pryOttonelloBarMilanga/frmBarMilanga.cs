@@ -19,7 +19,7 @@ namespace pryOttonelloBarMilanga
         // Variables globales
         int i = 0; //Se utiliza para recorrer las filas
         int j = 0; //Se utiliza para recorrer las columnas
-        decimal total = 0; 
+        decimal total = 0;
 
 
         private void label1_Click(object sender, EventArgs e)
@@ -36,10 +36,32 @@ namespace pryOttonelloBarMilanga
             dvgDatos.Rows.Add("Alberto", 0, 0, 0, 0);
         }
 
-        //Validar los datos de la Grilla
+        private void btnValidarDatos_Click(object sender, EventArgs e)
+        {
+            i = 0;
+            while(i < 4) 
+            {
+                j = 1;
+                while (j < 5)
+                {
+                    string valorCelda = dvgDatos.Rows[i].Cells[j].Value.ToString();
+                    // Verificar si el valor contiene alguna letra
+                    bool contieneLetras = valorCelda.Any(c => Char.IsLetter(c));
 
-        i = 0;
-        while (int <)
+                    if (contieneLetras)
+                    {
+                        MessageBox.Show("La celda debe contener números");
+                    }
+                    else 
+                    {
+                        Convert.ToDecimal(dvgDatos.Rows[i].Cells.[j].Value) < 0;
+                    
+                    } 
+                    
+                }
+            
+            }
+        }
     }
-
 }
+
