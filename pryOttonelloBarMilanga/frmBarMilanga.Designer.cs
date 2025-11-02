@@ -28,18 +28,19 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmBarMilanga));
             this.lblTitulo = new System.Windows.Forms.Label();
             this.dvgDatos = new System.Windows.Forms.DataGridView();
-            this.lblTotalGeneral = new System.Windows.Forms.Label();
-            this.btnCerrar = new System.Windows.Forms.Button();
-            this.btnValidarDatos = new System.Windows.Forms.Button();
-            this.btnMozodelDia = new System.Windows.Forms.Button();
-            this.btnTotales = new System.Windows.Forms.Button();
             this.Mozos = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Comidas = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.BebidasConAlcohol = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.BebidasSinAlcohol = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Postres = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.lblTotalGeneral = new System.Windows.Forms.Label();
+            this.btnCerrar = new System.Windows.Forms.Button();
+            this.btnValidarDatos = new System.Windows.Forms.Button();
+            this.btnMozodelDia = new System.Windows.Forms.Button();
+            this.btnTotales = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.dvgDatos)).BeginInit();
             this.SuspendLayout();
             // 
@@ -66,55 +67,7 @@
             this.dvgDatos.Name = "dvgDatos";
             this.dvgDatos.RowHeadersWidth = 62;
             this.dvgDatos.Size = new System.Drawing.Size(816, 223);
-            this.dvgDatos.TabIndex = 2;
-            // 
-            // lblTotalGeneral
-            // 
-            this.lblTotalGeneral.AutoSize = true;
-            this.lblTotalGeneral.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblTotalGeneral.Location = new System.Drawing.Point(51, 364);
-            this.lblTotalGeneral.Name = "lblTotalGeneral";
-            this.lblTotalGeneral.Size = new System.Drawing.Size(166, 29);
-            this.lblTotalGeneral.TabIndex = 3;
-            this.lblTotalGeneral.Text = "Total General:";
-            this.lblTotalGeneral.Click += new System.EventHandler(this.label1_Click);
-            // 
-            // btnCerrar
-            // 
-            this.btnCerrar.Location = new System.Drawing.Point(100, 417);
-            this.btnCerrar.Name = "btnCerrar";
-            this.btnCerrar.Size = new System.Drawing.Size(122, 45);
-            this.btnCerrar.TabIndex = 4;
-            this.btnCerrar.Text = "Cerrar";
-            this.btnCerrar.UseVisualStyleBackColor = true;
-            // 
-            // btnValidarDatos
-            // 
-            this.btnValidarDatos.Location = new System.Drawing.Point(238, 417);
-            this.btnValidarDatos.Name = "btnValidarDatos";
-            this.btnValidarDatos.Size = new System.Drawing.Size(122, 45);
-            this.btnValidarDatos.TabIndex = 5;
-            this.btnValidarDatos.Text = "Validar Datos";
-            this.btnValidarDatos.UseVisualStyleBackColor = true;
-            this.btnValidarDatos.Click += new System.EventHandler(this.btnValidarDatos_Click);
-            // 
-            // btnMozodelDia
-            // 
-            this.btnMozodelDia.Location = new System.Drawing.Point(376, 417);
-            this.btnMozodelDia.Name = "btnMozodelDia";
-            this.btnMozodelDia.Size = new System.Drawing.Size(122, 45);
-            this.btnMozodelDia.TabIndex = 6;
-            this.btnMozodelDia.Text = "Mozo del Dia";
-            this.btnMozodelDia.UseVisualStyleBackColor = true;
-            // 
-            // btnTotales
-            // 
-            this.btnTotales.Location = new System.Drawing.Point(514, 417);
-            this.btnTotales.Name = "btnTotales";
-            this.btnTotales.Size = new System.Drawing.Size(122, 45);
-            this.btnTotales.TabIndex = 7;
-            this.btnTotales.Text = "Totales";
-            this.btnTotales.UseVisualStyleBackColor = true;
+            this.dvgDatos.TabIndex = 1;
             // 
             // Mozos
             // 
@@ -151,6 +104,56 @@
             this.Postres.Name = "Postres";
             this.Postres.Width = 150;
             // 
+            // lblTotalGeneral
+            // 
+            this.lblTotalGeneral.AutoSize = true;
+            this.lblTotalGeneral.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblTotalGeneral.Location = new System.Drawing.Point(51, 364);
+            this.lblTotalGeneral.Name = "lblTotalGeneral";
+            this.lblTotalGeneral.Size = new System.Drawing.Size(166, 29);
+            this.lblTotalGeneral.TabIndex = 2;
+            this.lblTotalGeneral.Text = "Total General:";
+            this.lblTotalGeneral.Click += new System.EventHandler(this.label1_Click);
+            // 
+            // btnCerrar
+            // 
+            this.btnCerrar.Location = new System.Drawing.Point(758, 454);
+            this.btnCerrar.Name = "btnCerrar";
+            this.btnCerrar.Size = new System.Drawing.Size(112, 36);
+            this.btnCerrar.TabIndex = 6;
+            this.btnCerrar.Text = "Cerrar";
+            this.btnCerrar.UseVisualStyleBackColor = true;
+            this.btnCerrar.Click += new System.EventHandler(this.btnCerrar_Click);
+            // 
+            // btnValidarDatos
+            // 
+            this.btnValidarDatos.Location = new System.Drawing.Point(184, 417);
+            this.btnValidarDatos.Name = "btnValidarDatos";
+            this.btnValidarDatos.Size = new System.Drawing.Size(122, 45);
+            this.btnValidarDatos.TabIndex = 4;
+            this.btnValidarDatos.Text = "Validar Datos";
+            this.btnValidarDatos.UseVisualStyleBackColor = true;
+            this.btnValidarDatos.Click += new System.EventHandler(this.btnValidarDatos_Click);
+            // 
+            // btnMozodelDia
+            // 
+            this.btnMozodelDia.Location = new System.Drawing.Point(312, 417);
+            this.btnMozodelDia.Name = "btnMozodelDia";
+            this.btnMozodelDia.Size = new System.Drawing.Size(122, 45);
+            this.btnMozodelDia.TabIndex = 5;
+            this.btnMozodelDia.Text = "Mozo del Dia";
+            this.btnMozodelDia.UseVisualStyleBackColor = true;
+            // 
+            // btnTotales
+            // 
+            this.btnTotales.Location = new System.Drawing.Point(56, 417);
+            this.btnTotales.Name = "btnTotales";
+            this.btnTotales.Size = new System.Drawing.Size(122, 45);
+            this.btnTotales.TabIndex = 3;
+            this.btnTotales.Text = "Totales";
+            this.btnTotales.UseVisualStyleBackColor = true;
+            this.btnTotales.Click += new System.EventHandler(this.btnTotales_Click);
+            // 
             // frmBarMilanga
             // 
             this.ClientSize = new System.Drawing.Size(918, 514);
@@ -161,6 +164,7 @@
             this.Controls.Add(this.lblTotalGeneral);
             this.Controls.Add(this.dvgDatos);
             this.Controls.Add(this.lblTitulo);
+            this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Name = "frmBarMilanga";
             this.Text = "Bar Milanga";
             this.Load += new System.EventHandler(this.frmBarMilanga_Load);
